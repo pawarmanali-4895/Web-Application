@@ -47,39 +47,3 @@ Database Developer
 Student 5
 Tester
 
-7. Project Structure
-Student-Management-System/
-│
-├── index.html
-├── login.html
-├── dashboard.html
-├── students.html
-├── css/
-│   └── style.css
-├── js/
-│   └── script.js
-├── backend/
-│   └── database.php
-├── README.md
-└── .gitignore
-8. Agile Development Approach
-The project will be developed using Agile methodology.
-Sprint 1: Requirement collection and UI design.
-Sprint 2: Student registration and login.
-Sprint 3: Student record management.
-Sprint 4: Testing and bug fixing.
-9. How to Run the Project
-Clone the GitHub repository.
-Install XAMPP.
-Place the project folder inside the htdocs directory.
-Start Apache and MySQL.
-Configure the database connection.
-Open the application in a browser.
-10. Future Enhancements
-Student Attendance Management
-Report Generation
-Student Performance Tracking
-11. Repository
-This repository contains the source code and documentation of the Student Management System.
-Project Type: Web Application
-Subject: Agile Process
